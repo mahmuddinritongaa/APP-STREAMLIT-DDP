@@ -33,7 +33,7 @@ elif menu == "luas segitiga":
     st.image("https://i1.wp.com/saintif.com/wp-content/uploads/2020/07/Slide1-9.jpg?fit=1024%2C576&ssl=1" , width=400
              )
 
-    st.subheader("aplikasi menghitung luas segitiga
+    st.subheader("aplikasi menghitung luas segitiga")
     alas = st.number_input("masukkan alas segitiga")
     tinggi = st.number_input("masukkan tinggi segitiga")
     if st.button("hitung luas segitiga"):
